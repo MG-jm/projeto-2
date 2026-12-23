@@ -1,0 +1,49 @@
+selector{
+    property: value;
+}
+p {
+    color: rgb(255, 187, 0);
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+}
+ul li {
+    list-style-type: none;
+    text-align: center;
+}
+img { 
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+h1 {
+    color: rgb(0, 0, 0);
+    font-size: 36px;
+    text-align: center;
+}
+h2 {
+    color: rgb(0, 255, 13);
+    font-size: 24px;
+    text-align: center;
+}
+h3 {
+    color: rgb(255, 230, 0);
+    font-size: 18px;
+    text-align: center;
+}
+body {
+    background-color: rgba(74, 88, 134, 0.541);
+}
+
+h1 {
+    font-family: 'blocky', sans-serif;
+}
+h2 {
+    font-family: 'blocky', sans-serif;
+}
+h3 {
+    font-family: 'blocky', sans-serif;
+}
+p {
+    font-family: 'blocky', sans-serif;
+}
